@@ -1,5 +1,6 @@
 
 
+
 ![](https://github.com/sravyapara/python/blob/master/icp1%20documentation/quotient.PNG)
 
 ![](https://github.com/sravyapara/python/blob/master/icp1%20documentation/randomgen1.PNG)
