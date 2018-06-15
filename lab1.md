@@ -5,6 +5,7 @@ Member 1: Vineeth Reddy Kottam, class id :
 Member 2: Sravya Para, class id: 23
 
 ## Question 1:
+Validating password against database rules:
 
 	Initilazing the symbol list with the special characters to validate later in the code.
 	Checking for password length if it is less than 6 or greater than 16 using len operator
