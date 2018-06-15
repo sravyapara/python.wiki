@@ -6,11 +6,23 @@ Member 2: Sravya Para, class id: 23
 
 ## Question 1:
 
+	Initilazing the symbol list with the special characters to validate later in the code.
+	Checking for password length if it is less than 6 or greater than 16 using len operator
+
 ![](https://github.com/sravyapara/python/blob/master/lab1/Documentation/pwd1.png)
+
+	Checking if there is any number in the password using isdigit()
+	Checking for upper case and lower case alphabets using isupper() and islower()
 
 ![](https://github.com/sravyapara/python/blob/master/lab1/Documentation/pwd2.png)
 
+	Checking for special characters from the list declared.
+	If the given password matches all the conditions then the result is displayed as password is correct
+
 ![](https://github.com/sravyapara/python/blob/master/lab1/Documentation/pwd3.png)
+
+Output:
+The password is correct only if it matches all the conditions
 
 ![](https://github.com/sravyapara/python/blob/master/lab1/Documentation/pwdop.png)
 
