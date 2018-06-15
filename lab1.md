@@ -4,6 +4,8 @@ Member 1: Vineeth Reddy Kottam, class id :
 
 Member 2: Sravya Para, class id: 23
 
+Video link : https://github.com/sravyapara/python/blob/master/lab1/lab_video.mp4
+
 ## Question 1:
 Validating password against database rules:
 
