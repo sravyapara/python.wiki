@@ -92,11 +92,21 @@ First a class person is defined  and parameters are passed, also we made use of 
 
 ![](https://github.com/sravyapara/python/blob/master/lab1/Documentation/q5_3.png)
 
+**Inheritance and usage of super class:**
 We used inheritance from the class person to the class passenger and used the super class constructor
 We also made use of self in the code
-We created 4 classes person, passenger ,employee ,flight 
+We created classes person, passenger, employee ,flight 
 
-![](https://github.com/sravyapara/python/blob/master/lab1/Documentation/q5_4.png)
+![](https://github.com/sravyapara/python/blob/master/lab1/Documentation/Inheritance.png)
+
+**Multiple Inheritance:**
+
+![](https://github.com/sravyapara/python/blob/master/lab1/Documentation/Multiple%20Inheritance.png)
+
+**Private class:**
+Used a private data member in Flight class to not to disclose the flight details.
+
+![](https://github.com/sravyapara/python/blob/master/lab1/Documentation/Private%20class.png)
 
 Output:
 
