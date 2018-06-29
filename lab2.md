@@ -36,15 +36,19 @@ We applied svc with Linear kernel  and RBF Kernel.
 
 ![](https://github.com/sravyapara/python/blob/master/lab2/documentation/q2code.PNG)
 
+output:
+
 ![](https://github.com/sravyapara/python/blob/master/lab2/documentation/q2op.PNG)
 
-	linear kernel is better than RBF kernel as the accuracy for RBF is less than linear and the accuracy score is dependent on the Random state numerical.
+linear kernel is better than RBF kernel as the accuracy for RBF is less than linear and the accuracy score is dependent on the Random state numerical.
 
 ## Question 3:
 
 The input sentence is taken from a file and the lemmatizing, stemming, tokenization, count are performed using the imported libraries
 
 ![](https://github.com/sravyapara/python/blob/master/lab2/documentation/NLTKQ2.PNG)
+
+output:
 
 ![](https://github.com/sravyapara/python/blob/master/lab2/documentation/NLTKOutputQ2.PNG)
 
