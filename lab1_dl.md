@@ -2,6 +2,8 @@ Team Members:
 1.	Vineeth Reddy Kottam(18)
 2.	Sravya Para(23)
 3.	Madhukar Reddy(37)
+
+
 OBJECTIVE:
 Applying Logistic Regression with a data set which is not used previously by changing the hyper parameter and also plot tensor flow graph.
 Approach:
