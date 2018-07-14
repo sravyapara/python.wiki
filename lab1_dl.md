@@ -72,41 +72,68 @@ Tensor flow:
 Best Result:
 On using AdagradOptimizer we get less loss and better accuracy for a learning rate of 0.01.
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/BestAccQ1.PNG)
+
 Objective:
+
 Applying Word embedding’s with a data set which is not used previously by changing the hyper parameter and also plot tensor flow graph.
+
 Approach:
-Used a sample data and changed all the hyper parameters like learning rate, Optimizers and Number of steps. 
+
+Used a sample data and changed all the hyper parameters like learning rate, Optimizers and Number of steps.
+ 
 Code Snippet:
+
 Giving vocabulary size as 2000 so that graph is clear
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/CS5.PNG)
 
 Assigning all the parameters 
  
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/CS6.PNG)
+
 Setting Input Data
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/CS8.PNG)
+
 Calculating Loss function
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/CS9.PNG)
+
 Plotting the data 
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/CS10.PNG)
+
 Question 2
+
 Used some random text stored in a text file.
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/DataQ2.PNG)
+
 Hyper parameters
+
 Changing Optimizers
+
 1. Learning rate = 0.0001, No of steps = 20, Optimizer = AdagradOptimizer
 
 Loss is 0.321
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/OPT1.png)
+
 2. Learning rate = 0.0001, No of steps = 20, Optimizer=GradientDescentOptimizer
  Loss is 0.306
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/OPT2.png)
+
 3. Learning rate = 0.0001, No of steps = 20, Optimizer = AdamOptimizer
    Loss is 0.302
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/OPT3.png)
+
 4.  Learning rate = 0.0001, No of steps = 20, Optimizer = RMSPropOptimizer
 Loss is 0.338
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/OPT4.png)
+
 Changing Learning Rate:
 1. Learning rate = 0.001, No of steps = 20, Optimizer = AdagradOptimizer
 
@@ -115,21 +142,28 @@ Loss is 0.318
 Loss is 0.336
 3.   Learning rate = 0.1, No of steps = 20, Optimizer = AdagradOptimizer
  Loss is 0.28
+
 Changing No of steps:
 1. Learning rate = 0.001, No of steps = 20, Optimizer = AdagradOptimizer
 
 Loss is 0.318
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/N1.png)
+
 2. Learning rate = 0.001, No of steps = 100, Optimizer = AdagradOptimizer
 
 Loss is 0.34
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/N2.png)
+
 3. Learning rate = 0.001, No of steps = 200, Optimizer = AdagradOptimizer
 
 Loss is 0.306
 
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/N3.png)
+
 Tensor flow:
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/TensorflowQ2.PNG)
 
 
