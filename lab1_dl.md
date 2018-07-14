@@ -6,23 +6,41 @@ Team Members:
 
 OBJECTIVE:
 Applying Logistic Regression with a data set which is not used previously by changing the hyper parameter and also plot tensor flow graph.
+
 Approach:
+
 Used load_breast_cancer dataset in this question from Scikit library to calculate loss and accuracy.
+
 Question 1
+
 Dataset Used:
+
 We used load_breast_cancer dataset provided by scikit library which should have a total samples of 569 and dimension as 30.
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/Dataset1.png)
+
 Code Snippet:
+
 Loaded the load_breast_cancer and setting the data and target.
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/CS1.PNG)
+
 Reshaping the dataset data and assigning the placeholders
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/CS2.PNG)
+
 Assigning weights and base to fine logistic regression. Used sigmoid function to fine the logistic regression. And on using sigmoid cross entropy with logits we are finding loss. Optimizing the loss using different optimizers for minimizing the loss.
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/CS3.PNG)
+
 Giving number of steps and finding accuracy.
+
  ![](https://github.com/sravyapara/python/blob/master/deeplearning_lab1/documentation/CS4.PNG)
+
 Hyper parameter:
+
 Changing Optimizers
+
 1. Learning rate = 0.0001, No of steps = 400, Optimizer = AdagradOptimizer
 
 Loss is 0.615
