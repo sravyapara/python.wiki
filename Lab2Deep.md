@@ -49,7 +49,9 @@ Loss: 0.205719, Accuracy: 1
 
 Tensor Flow:
 
+![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q1%20Tensor%201.PNG)
 
+![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q1%20Tensor%202.PNG)
 
 Question 2
 
