@@ -8,7 +8,7 @@ Sravya Para(23)
 
 Madhukar Reddy(37)
 
-OBJECTIVE:
+Objective:
 
 Applying Text classification and Image classification for CNN Model. Applying Text classification for RNN Model and comparing Text classification for both CNN and RNN Model using a different data set that is not used in the class
 
