@@ -24,7 +24,7 @@ Workflow:
 
 Question 1:
 
-Text classification of CNN Model with a different test data. Change the hyper parameters and note down the accuracy.
+Text classification of CNN Model with a different test data. Change the hyper parameters and note down the accuracy. Here I'm observing the changes with respect to learning rate in the below cases. I observed that as the learning rate is decreasing Accuracy is increasing and loss is decreasing.
 
 Case 1:
 
@@ -49,6 +49,8 @@ Loss: 0.205719, Accuracy: 1
 
 Question 2
 
+Text classification of RNN Model with a different test data. Change the hyper parameters and note down the accuracy. Here I'm observing the changes with respect to learning rate in the below cases. I observed that as the learning rate is decreasing Accuracy is increasing and loss is decreasing.
+
 Case 1:
 
  Optimizer: AdamOptimizer learning_rate = 0.01 training_iters = 2000
@@ -69,6 +71,14 @@ Optimizer: AdamOptimizer learning_rate = 0.0001 training_iters = 2000
 Average Loss= 2.540796, Average Accuracy= 32.00%
 
 ![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q2.3.PNG)
+
+Question 3:
+
+As comparing the results in Question 1 and Question 2, I Found that CNN Model is the best model to implement text classification because for the same learning rates, same Optimizer's and same data we observed that loss is less in CNN Model and Accuracy is more in the CNN Model.
+
+Question 4:
+
+
 
 
 
