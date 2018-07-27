@@ -40,6 +40,16 @@ Loss: 3.95818, Accuracy: 0.333333
 
 ![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q1.2.PNG)
 
+Case 3:
+
+Optimizer: AdamOptimizer Learning Rate: 0.0001 No of steps: 400
+Loss: 0.205719, Accuracy: 1 
+
+![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q1.3.PNG)
+
+
+
+
 
 
 
