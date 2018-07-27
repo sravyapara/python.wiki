@@ -47,6 +47,14 @@ Loss: 0.205719, Accuracy: 1
 
 ![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q1.3.PNG)
 
+Question 2
+
+Case 1:
+
+ Optimizer: AdamOptimizer learning_rate = 0.01 training_iters = 2000
+Average Loss= 7.419359, Average Accuracy= 1.00%
+
+![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q2.1.PNG)
 
 
 
