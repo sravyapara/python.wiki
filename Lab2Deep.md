@@ -47,6 +47,10 @@ Loss: 0.205719, Accuracy: 1
 
 ![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q1.3.PNG)
 
+Tensor Flow:
+
+
+
 Question 2
 
 Text classification of RNN Model with a different test data. Change the hyper parameters and note down the accuracy. Here I'm observing the changes with respect to learning rate in the below cases. I observed that as the learning rate is decreasing Accuracy is increasing and loss is decreasing.
