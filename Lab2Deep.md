@@ -78,6 +78,28 @@ As comparing the results in Question 1 and Question 2, I Found that CNN Model is
 
 Question 4:
 
+Used Image data from the link  https://www.kaggle.com/slothkong/10-monkey-species to implement image classification in CNN Model.
+
+Case 1:
+
+Filter size 16,36 final layer = 128 No of Steps: 500
+Test accuracy 0.131
+
+![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q4.1.PNG)
+
+Case 2:
+
+Filter size 32,64 final layer = 128 No of Steps: 500
+Test accuracy 0.1845
+
+![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q4.2.PNG)
+
+Case 3:
+Filter size 64,128 final layer = 128 No of Steps: 500
+Test accuracy 0.3878
+
+![](https://github.com/sravyapara/python/blob/master/Lab2Deep/Documentation/Q4.3.PNG)
+
 
 
 
